@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/nikhil-kumar-singh-a167b2279/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="126" /></a>
 <a href="https://github.com/Nikhil79922"><img src="assets/btn-github.svg" alt="GitHub" width="126" /></a>
 <a href="https://leetcode.com/u/NikkssyDev/"><img src="assets/btn-leetcode.svg" alt="LeetCode" width="126" /></a>
-<a href="https://drive.google.com/file/d/1dS6xP0sRmNGNgZx-zLcl_d_ccAb-QNmL/view?usp=sharing"><img src="assets/btn-resume.svg" alt="Résumé" width="126" /></a>
+<a href="[https://drive.google.com/file/d/1dS6xP0sRmNGNgZx-zLcl_d_ccAb-QNmL/view?usp=sharing](https://drive.google.com/file/d/1FHbPEUEo0niL4yagI-AWU9gXNArqpBH9/view?usp=drive_link)"><img src="assets/btn-resume.svg" alt="Résumé" width="126" /></a>
 
 
 **Nikhil Kumar Singh** · Java Backend Engineer · Spring Boot · Microservices · Kafka · AWS
