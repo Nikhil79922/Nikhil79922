@@ -1,34 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="346" height="190" viewBox="0 0 346 190" font-family="Arial, Helvetica, sans-serif" role="img">
-<title>Library management</title>
-<defs>
- <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101f34"/><stop offset="1" stop-color="#0b1324"/></linearGradient>
- <radialGradient id="light"><stop stop-color="#66f5cf" stop-opacity=".17"/><stop offset="1" stop-color="#66f5cf" stop-opacity="0"/></radialGradient>
- <clipPath id="bounds"><rect x="2" y="4" width="342" height="182" rx="16"/></clipPath>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="346" height="202" viewBox="0 0 346 202" role="img">
+<title>Library management — PAYMENT CONSISTENCY</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161a29"/><stop offset="1" stop-color="#10121d"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#686bf1" stop-opacity=".105"/><stop offset="1" stop-color="#686bf1" stop-opacity="0"/></radialGradient>
+<linearGradient id="line" x2="1"><stop stop-color="#686bf1"/><stop offset="1" stop-color="#29d4ee"/></linearGradient>
+<clipPath id="clip"><rect x="1" y="1" width="344" height="200" rx="14"/></clipPath></defs>
 <style>
-@keyframes cardScan {to {stroke-dashoffset:-300}}
-@keyframes arrowBreathe {0%,100% {opacity:.55} 50% {opacity:1}}
-.scan-line {animation:cardScan 16s linear infinite}
-.card-arrow {animation:arrowBreathe 5.5s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce) {
- .scan-line {animation:none!important;opacity:0}
- .card-arrow {animation:none!important;opacity:1}
-}
+@keyframes arrive{from{opacity:.72;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+.content{animation:arrive .9s 0s cubic-bezier(.22,1,.36,1) both}
+.underline{stroke-dasharray:300;animation:draw 1.15s 0s cubic-bezier(.22,1,.36,1) both}
+@media(prefers-reduced-motion:reduce){.content,.underline{animation:none!important;opacity:1;stroke-dashoffset:0}}
 </style>
-
-<g clip-path="url(#bounds)">
- <rect width="346" height="190" fill="url(#surface)"/>
- <ellipse cx="321" cy="6" rx="160" ry="119" fill="url(#light)"/>
- <path d="M207 0l87 50 57-32m-101-18 75 43 27-15m-92-32 63 36 20-11m-151-18 96 55 62-35" fill="none" stroke="#66f5cf" opacity=".1"/>
+<g clip-path="url(#clip)"><rect width="346" height="202" fill="url(#bg)"/><ellipse cx="305" cy="-14" rx="155" ry="126" fill="url(#glow)"/></g>
+<rect x="1" y="1" width="344" height="200" rx="14" fill="none" stroke="#2b3043" stroke-width="1.5"/>
+<path class="underline" d="M21 3H322" stroke="url(#line)" stroke-width="2" stroke-linecap="round" fill="none"/>
+<g class="content">
+ <text x="22" y="37" font-size="12" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing=".9" font-weight="600" fill="#686bf1">01 / PAYMENT CONSISTENCY</text>
+ <g transform="translate(305 22)" stroke="#686bf1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0 12 12 0M2 0h10v10"/></g>
+ <text x="22" y="75" fill="#f2f3f7" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-.5">Library management</text>
+ <text x="22" y="106" fill="#a1a7b8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15">Stripe &amp; Razorpay verification,</text>
+ <text x="22" y="127" fill="#a1a7b8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15">idempotent fine settlement.</text>
+ <path d="M22 147H324" stroke="#2b3043" stroke-width="1"/>
+ <text x="22" y="173" fill="#686bf1" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">JAVA   /   SPRING BOOT   /   JPA</text>
+ <text x="22" y="193" fill="#777e94" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1">VIEW REPOSITORY</text>
 </g>
-<rect x="2.5" y="4.5" width="341" height="181" rx="16" fill="none" stroke="#30445d"/>
-<g transform="translate(22 22) scale(0.9583333333333334)" color="#66f5cf" stroke="#66f5cf" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20m-16 5h4"/></g>
-<text x="55" y="38" font-size="12" font-weight="700" fill="#66f5cf" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="1.25">PAYMENTS</text>
-<g class="card-arrow" transform="translate(306 27)" stroke="#66f5cf"><path d="M0 12 12 0M1 0h11v11" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
-<text x="22" y="78" font-size="24" font-weight="700" fill="#f3f8ff" letter-spacing="-.55">Library management</text>
-<text x="22" y="104" font-size="15" font-weight="400" fill="#b8cada" >I verify Stripe and Razorpay payments</text>
-<text x="22" y="125" font-size="15" font-weight="400" fill="#b8cada" >for memberships and overdue books.</text>
-<path d="M22 142H322" stroke="#29394d"/>
-<path class="scan-line" d="M22 142H322" fill="none" stroke="#66f5cf" stroke-width="2" stroke-dasharray="28 272" opacity=".78"/>
-<text x="22" y="167" font-size="13.5" font-weight="700" fill="#66f5cf" xml:space="preserve">Spring Boot   /   JPA   /   Stripe</text>
 </svg>

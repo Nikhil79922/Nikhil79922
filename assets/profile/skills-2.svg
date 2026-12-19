@@ -1,26 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="346" height="272" viewBox="0 0 346 272" font-family="Arial, Helvetica, sans-serif" role="img">
 <title>Security · Testing · Deployment</title>
-<rect x="2" y="4" rx="16" width="342" height="264" fill="#0e1a2c" stroke="#30445d"/>
-<path d="M22 92H324M22 180H324" stroke="#27394f"/>
-<g transform="translate(0 0)">
- <rect x="18" y="23" width="36" height="36" rx="10" fill="#ffd08b" fill-opacity=".09"/>
- <g transform="translate(25 30) scale(0.9166666666666666)" color="#ffd08b" stroke="#ffd08b" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></g>
- <text x="68" y="32" font-size="17" font-weight="700" fill="#f3f8ff" >Security</text>
- <text x="68" y="54" font-size="14" font-weight="400" fill="#b8cada" >Spring Security, OAuth 2.0, JWT</text>
- <text x="68" y="73" font-size="14" font-weight="400" fill="#b8cada" >Role-based access, signed webhooks</text>
+<style>
+@keyframes fadeIn{from{opacity:.55}to{opacity:1}}
+.skill-0{animation:fadeIn .6s cubic-bezier(.22,1,.36,1) both}
+.skill-88{animation:fadeIn .7s .12s cubic-bezier(.22,1,.36,1) both}
+.skill-176{animation:fadeIn .8s .22s cubic-bezier(.22,1,.36,1) both}
+@media(prefers-reduced-motion:reduce){.skill-0,.skill-88,.skill-176{animation:none!important}}
+</style>
+
+<rect x="2" y="4" rx="16" width="342" height="264" fill="#161a29" stroke="#2b3043"/>
+<path d="M22 92H324M22 180H324" stroke="#252a3b"/>
+<g class="skill-0" transform="translate(0 0)">
+ <rect x="18" y="23" width="36" height="36" rx="10" fill="#e9b977" fill-opacity=".09"/>
+ <g transform="translate(25 30) scale(0.9166666666666666)" color="#e9b977" stroke="#e9b977" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></g>
+ <text x="68" y="32" font-size="17" font-weight="700" fill="#f2f3f7" >Security</text>
+ <text x="68" y="54" font-size="14" font-weight="400" fill="#a1a7b8" >Spring Security, OAuth 2.0, JWT</text>
+ <text x="68" y="73" font-size="14" font-weight="400" fill="#a1a7b8" >Role-based access, signed webhooks</text>
 </g>
-<g transform="translate(0 88)">
- <rect x="18" y="23" width="36" height="36" rx="10" fill="#66f5cf" fill-opacity=".09"/>
- <g transform="translate(25 30) scale(0.9166666666666666)" color="#66f5cf" stroke="#66f5cf" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M7 2h10M9 2v7L3 19q-1 3 2 3h14q3 0 2-3L15 9V2M7 14h10"/></g>
- <text x="68" y="32" font-size="17" font-weight="700" fill="#f3f8ff" >Testing</text>
- <text x="68" y="54" font-size="14" font-weight="400" fill="#b8cada" >JUnit 5, Mockito, AssertJ</text>
- <text x="68" y="73" font-size="14" font-weight="400" fill="#b8cada" >Unit tests, API testing with Postman</text>
+<g class="skill-88" transform="translate(0 88)">
+ <rect x="18" y="23" width="36" height="36" rx="10" fill="#686bf1" fill-opacity=".09"/>
+ <g transform="translate(25 30) scale(0.9166666666666666)" color="#686bf1" stroke="#686bf1" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M7 2h10M9 2v7L3 19q-1 3 2 3h14q3 0 2-3L15 9V2M7 14h10"/></g>
+ <text x="68" y="32" font-size="17" font-weight="700" fill="#f2f3f7" >Testing</text>
+ <text x="68" y="54" font-size="14" font-weight="400" fill="#a1a7b8" >JUnit 5, Mockito, AssertJ</text>
+ <text x="68" y="73" font-size="14" font-weight="400" fill="#a1a7b8" >Unit tests, API testing with Postman</text>
 </g>
-<g transform="translate(0 176)">
- <rect x="18" y="23" width="36" height="36" rx="10" fill="#87caff" fill-opacity=".09"/>
- <g transform="translate(25 30) scale(0.9166666666666666)" color="#87caff" stroke="#87caff" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 2.5 7.5v10L12 23l9.5-5.5v-10L12 2zM3 7.5l9 5 9-5M12 12.5V23M7.5 5 17 10"/></g>
- <text x="68" y="32" font-size="17" font-weight="700" fill="#f3f8ff" >Deployment</text>
- <text x="68" y="54" font-size="14" font-weight="400" fill="#b8cada" >Docker, GitHub Actions, Nginx</text>
- <text x="68" y="73" font-size="14" font-weight="400" fill="#b8cada" >AWS EC2, S3, Linux</text>
+<g class="skill-176" transform="translate(0 176)">
+ <rect x="18" y="23" width="36" height="36" rx="10" fill="#29d4ee" fill-opacity=".09"/>
+ <g transform="translate(25 30) scale(0.9166666666666666)" color="#29d4ee" stroke="#29d4ee" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 2.5 7.5v10L12 23l9.5-5.5v-10L12 2zM3 7.5l9 5 9-5M12 12.5V23M7.5 5 17 10"/></g>
+ <text x="68" y="32" font-size="17" font-weight="700" fill="#f2f3f7" >Deployment</text>
+ <text x="68" y="54" font-size="14" font-weight="400" fill="#a1a7b8" >Docker, GitHub Actions, Nginx</text>
+ <text x="68" y="73" font-size="14" font-weight="400" fill="#a1a7b8" >AWS EC2, S3, Linux</text>
 </g>
 </svg>
