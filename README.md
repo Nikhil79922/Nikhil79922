@@ -1,123 +1,158 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Nikhil Kumar Singh, Java Backend Engineer" width="100%"/>
+# Nikhil Kumar Singh
 
-<br/>
-<br/>
+### Backend Software Engineer · Java / Spring Boot · Node.js
 
-<a href="mailto:ns94301918@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="126" /></a>
-<a href="https://www.linkedin.com/in/nikhil-kumar-singh-a167b2279/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="126" /></a>
-<a href="https://github.com/Nikhil79922"><img src="assets/btn-github.svg" alt="GitHub" width="126" /></a>
-<a href="https://leetcode.com/u/NikkssyDev/"><img src="assets/btn-leetcode.svg" alt="LeetCode" width="126" /></a>
-<a href="https://drive.google.com/file/d/1FHbPEUEo0niL4yagI-AWU9gXNArqpBH9/view?usp=drive_link"><img src="assets/btn-resume.svg" alt="Résumé" width="126" /></a>
+**Building reliable APIs, event-driven systems, and payment workflows.**
 
+[**Explore projects**](#selected-projects) · [**Engineering toolkit**](#engineering-toolkit) · [**Experience**](#experience) · [**Resume**](https://drive.google.com/file/d/1FHbPEUEo0niL4yagI-AWU9gXNArqpBH9/view) · [**LinkedIn**](https://www.linkedin.com/in/nikhil-kumar-singh-a167b2279/)
 
-**Nikhil Kumar Singh** · Java Backend Engineer · Spring Boot · Microservices · Kafka · AWS
+![Java](https://img.shields.io/badge/Java-Backend-243447?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Microservices-243447?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-APIs-243447?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Data-243447?style=flat-square) ![Kafka](https://img.shields.io/badge/Kafka-Events-243447?style=flat-square)
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+---
 
-## About
+## Profile
 
-Java backend engineer with **2+ years** of professional and internship experience building scalable REST APIs and microservices. I specialize in event-driven systems, distributed transactions, secure authentication, and production payment integrations, deployed on AWS with Docker and automated CI/CD.
+I'm a software engineer at **Narola Infotech**, working on backend APIs, integrations, and e-commerce workflows. My professional background is primarily in **Node.js / JavaScript**, and I build **Java / Spring Boot** systems to deepen my work in backend architecture, persistence, concurrency, and distributed systems.
 
-<img src="assets/metrics.svg" alt="Key metrics: 5 production apps, 50,000+ users, 99.9% uptime, ~40% faster deployments, 4 payment gateways" width="100%" />
+I focus on the parts that make applications dependable: **transaction boundaries, idempotent event handling, secure authentication, payment reconciliation, and observable service-to-service communication**.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+> **Currently exploring:** Java Backend Engineer and backend-focused Software Engineer opportunities.
 
-## Technical Skills
+## Selected projects
 
-<img src="assets/stack.svg" alt="Technology stack: Java, Spring Boot, Kafka, RabbitMQ, PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions" width="100%" />
+The projects below are selected for their architectural depth and interview relevance, with links to the actual repositories.
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Java (Collections, Multithreading, CompletableFuture, Streams, Virtual Threads), JavaScript |
-| **Frameworks** | Spring Boot, Spring MVC, Spring Security, Spring Cloud Gateway, Hibernate / JPA, Node.js, Hapi.js |
-| **Architecture** | REST API Design, Microservices, Event-Driven Architecture, Saga Pattern, Distributed Transactions, API Gateway (Spring Cloud Gateway, KrakenD), Service Discovery (Eureka) |
-| **Messaging** | Apache Kafka, RabbitMQ, gRPC |
-| **Data** | PostgreSQL, MySQL, MongoDB, MSSQL, Cassandra, Redis, Elasticsearch |
-| **Security** | JWT, RBAC, OAuth 2.0, Refresh Token Rotation, Rate Limiting, Webhook Signature Verification, Idempotency |
-| **Cloud and DevOps** | AWS (EC2, S3), Docker, Docker Compose, GitHub Actions CI/CD, Nginx, Linux |
-| **Integrations** | Razorpay, Square, Place to Pay, ATH Móvil, Stripe, Twilio, SendGrid |
-| **Frontend** | React, Next.js, Redux Toolkit, Tailwind CSS |
-| **Tooling** | Git, Maven, IntelliJ IDEA, Jira, Confluence |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="assets/divider.svg" alt="" width="100%" />
+### [Banking System](https://github.com/Nikhil79922/Banking-System)
+**Java · Spring Boot · PostgreSQL · Kafka**
+
+A service-oriented banking backend spanning account management, transactions, fraud detection, payments, and notifications.
+
+**Engineering focus:** service boundaries, asynchronous workflows, fraud screening, payment-provider abstraction, and transaction processing.
+
+[Explore source →](https://github.com/Nikhil79922/Banking-System)
+
+</td>
+<td width="50%" valign="top">
+
+### [Salon Management System](https://github.com/Nikhil79922/Salon-Management-System)
+**Java · Spring Cloud · Eureka · RabbitMQ**
+
+Multi-service booking platform covering users, salons, service offerings, bookings, reviews, and payment workflows.
+
+**Engineering focus:** service discovery, API gateway routing, OpenFeign communication, message-driven notifications, and provider strategies.
+
+[Explore source →](https://github.com/Nikhil79922/Salon-Management-System)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Library Management System](https://github.com/Nikhil79922/library-management-system)
+**Java · Spring Boot · JPA · Docker**
+
+A backend for managing library operations, including book loans and membership-payment workflows.
+
+**Engineering focus:** domain validation, payment verification, subscription state, persistence, and scheduled processing.
+
+[Explore source →](https://github.com/Nikhil79922/library-management-system)
+
+</td>
+<td width="50%" valign="top">
+
+### [Job Application Portal](https://github.com/Nikhil79922/job_application_portal)
+**Node.js · TypeScript · PostgreSQL · Redis · Kafka**
+
+A distributed job platform with recruiter and candidate workflows, asynchronous background processing, and payment services.
+
+**Engineering focus:** gateway-level concerns, authentication, event consumers, caching, and structured logging.
+
+[Explore source →](https://github.com/Nikhil79922/job_application_portal)
+
+</td>
+</tr>
+</table>
+
+[**Browse all repositories →**](https://github.com/Nikhil79922?tab=repositories)
+
+## Engineering toolkit
+
+Instead of an exhaustive technology catalogue, here are the tools and concepts I actively work with or practice.
+
+| Focus | Technologies and concepts |
+| :--- | :--- |
+| **Java backend** | Java, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, Maven |
+| **Backend development** | Node.js, TypeScript / JavaScript, REST APIs, service-layer design |
+| **Distributed systems** | Kafka, RabbitMQ, Spring Cloud Gateway, Eureka, OpenFeign, idempotency, retries |
+| **Databases and caching** | PostgreSQL, MySQL, MongoDB, Redis, SQL query optimization, transactions |
+| **Security and integrations** | JWT, OAuth 2.0, RBAC, webhook signature verification, Razorpay, Stripe |
+| **Infrastructure** | Docker, Docker Compose, AWS fundamentals, Nginx, GitHub Actions, Git |
+| **Frontend (supporting)** | React, Next.js, Tailwind CSS |
+
+### What I think about when designing a backend
+
+```text
+Client request
+    |
+    v
+Authentication / Authorization
+    |
+    v
+API / Validation
+    |
+    v
+Business rules --> Transaction boundaries
+    |
+    +-----------> Database / Cache
+    |
+    +-----------> Outbox / Message Broker
+                       |
+                       v
+                Idempotent consumer
+                       |
+                       v
+                Retry / Failure handling
+```
+
+*This is a conceptual reference flow; implementation details vary by project.*
 
 ## Experience
 
-### Software Developer · Narola Infotech
-*January 2025 – Present*
+**Software Engineer — [Narola Infotech](https://www.narolainfotech.com/)**  
+*January 2025 – Present · Backend / e-commerce development*
 
-- Designed and built REST APIs and microservices with Java, Spring Boot, and Hibernate/JPA.
-- Implemented asynchronous service communication with Apache Kafka and RabbitMQ.
-- Built distributed transaction workflows using the Saga Pattern and compensating transactions.
-- Implemented JWT authentication, RBAC, and refresh-token rotation.
-- Integrated Razorpay with webhook verification and idempotency to prevent duplicate processing.
-- Added Redis caching to reduce API latency and database load.
-- Containerized services with Docker and automated CI/CD with GitHub Actions, cutting deployment time by ~40%, on AWS.
+- Develop and maintain backend features, REST endpoints, and e-commerce business workflows.
+- Work across API design, data persistence, third-party integrations, and production debugging.
+- Implement payment-related flows and integrations that require careful status handling, callbacks, and reconciliation.
+- Collaborate across services and application layers to ship features and resolve defects.
 
-**Outcome:** 5 production applications · 50,000+ users · 99.9% uptime
-**Systems delivered:** `DONRIFA` `ENIRA` `ALICE` `HIVEONE` `ERP Automation` `OCR System`
+**Earlier experience:** Web development internships and project work in full-stack engineering.
 
-### Web Development Intern · TechnoHacks EduTech, CodSoft, Bharat Intern
-*July 2023 – September 2023*
+## Engineering interests
 
-<img src="assets/divider.svg" alt="" width="100%" />
+- **Consistency and correctness:** database transactions, optimistic/pessimistic locking, outbox patterns, deduplication.
+- **Service reliability:** resilience, failure recovery, background processing, logging, and monitoring.
+- **Java fundamentals:** OOP, collections, streams, concurrency, testing with JUnit and Mockito.
+- **Practical design:** clear API contracts, modular code, maintainable abstractions, and measurable trade-offs.
 
-## Projects
+## Education and recognition
 
-| Project | Stack | Highlights |
-|---|---|---|
-| **Banking Microservices** | `Java` `Spring Boot` `Kafka` `PostgreSQL` | Saga Pattern, compensating transactions, event-driven communication, idempotent consumers |
-| **Salon Booking Platform** | `Spring Boot` `Cloud Gateway` `Eureka` `PostgreSQL` `Docker` | Six services (users, salons, categories, services, bookings, payments) with service discovery and gateway routing |
-| **Job Application Portal** | `Spring Boot` `Kafka` `Redis` `JWT` | API Gateway, refresh-token rotation, caching, event messaging, Razorpay integration |
-| **Real-Time Chat Application** | `Java` `RabbitMQ` `Redis` | Concurrent messaging with asynchronous queues and caching |
-| **Redis Caching Module** | `Java` `Redis` | Caching layer that reduces API response times |
-| **E-Commerce Application** | `MERN` `Redux` `Stripe` | Cart management, payments, automated email workflows |
-| **AgroNet** | `MERN` | Direct farmer-to-buyer marketplace: listings, orders, authentication |
-| **GenAI Applications** | `Node.js` `AI APIs` | Text, image, and audio generation via asynchronous pipelines |
+**B.Tech — Computer Science & Engineering** · Sandip University (2025)
 
-<img src="assets/divider.svg" alt="" width="100%" />
+**Employee of the Month** · Narola Infotech (December 2025)
 
-## Payment Integrations
+## Connect
 
-| Gateway | Region | Implementation |
-|---|---|---|
-| **Square** | US / Global | Payments API, Orders API, OAuth 2.0, webhook handling |
-| **Place to Pay** | Latin America | Session-based checkout, status polling, HMAC validation |
-| **ATH Móvil** | Puerto Rico | Production payment request flow and callback handling |
-| **Razorpay** | India | Orders API, capture, refunds, UPI, cards, webhook verification |
+I enjoy discussing backend engineering, architecture decisions, and roles where I can contribute to reliable software systems.
 
-Across all gateways: full payment lifecycle handling, webhook-driven order reconciliation, idempotent processing, defensive error handling and logging, a unified payment service abstraction, and PCI-oriented design (raw card data is never stored).
+[**Email**](mailto:ns94301918@gmail.com) · [**LinkedIn**](https://www.linkedin.com/in/nikhil-kumar-singh-a167b2279/) · [**Portfolio**](https://nikhil79922.github.io/PortFolio/) · [**LeetCode**](https://leetcode.com/u/NikkssyDev/) · [**Resume**](https://drive.google.com/file/d/1FHbPEUEo0niL4yagI-AWU9gXNArqpBH9/view)
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
-## Recognition
-
-- **Agile Person of the Team 2026**, Narola Infotech, for Agile/Scrum ownership and delivery
-- **Employee of the Month**, Narola Infotech, for consistent performance and ownership
-- **200+ DSA problems solved** across LeetCode, CodeChef, and GeeksforGeeks, with a 100-day LeetCode streak badge
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-## Education
-
-**B.Tech, Computer Science and Engineering** · Sandip University, Nashik · Graduated 2025 · CGPA 9.11
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-## Contact
-
-<div align="center">
-
-<a href="mailto:ns94301918@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="126" /></a>
-<a href="https://www.linkedin.com/in/nikhil-kumar-singh-a167b2279/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="126" /></a>
-<a href="https://github.com/Nikhil79922"><img src="assets/btn-github.svg" alt="GitHub" width="126" /></a>
-
-<br/>
-
-<img src="assets/footer.svg" alt="Let’s build something reliable" width="100%" />
-
-</div>
+<sub>Designed for clarity: actual work, selected projects, and engineering decisions over decorative widgets.</sub>
