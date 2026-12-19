@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="44" viewBox="0 0 125 44" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>LeetCode</title>
+<rect x="1" y="2" width="123" height="40" rx="10" fill="#101e31" stroke="#324964"/>
+<g transform="translate(13 12.5) scale(0.7916666666666666)" color="#66f5cf" stroke="#66f5cf" stroke-width="1.85" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M15 2 4.5 12.5a3 3 0 0 0 0 4.3l4.2 4.1c1.5 1.5 3.7 1.4 5.1 0l2.8-2.8M9 8q3-3 6 0l2 2m-6 4h10" stroke-width="2.4"/></g>
+<text x="41" y="27.3" font-size="14.5" font-weight="700" fill="#f3f8ff" >LeetCode</text>
+</svg>
