@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile/compact.svg" />
-  <img src="assets/profile/masthead.svg" alt="Nikhil Kumar Singh — Backend Engineer · Java, Spring Boot and Node.js" width="100%" />
+  <img src="assets/profile/masthead.svg" alt="Nikhil Kumar Singh — Backend Software Engineer focused on Java, Spring Boot and Node.js" width="100%" />
 </picture>
 </p>
 
@@ -13,11 +13,15 @@
   <a href="mailto:ns94301918@gmail.com"><img src="assets/profile/email.svg" alt="Email Nikhil" /></a>
 </p>
 
-At **Narola Infotech**, I build Node.js APIs for e-commerce. I work on checkout and reconcile orders with payments from Square, Placetopay and ATH Móvil.
+I build backend systems focused on reliability, payments, and distributed workflows. At **Narola Infotech**, I develop Node.js APIs for e-commerce. I work on checkout and reconcile orders with payments from Square, Placetopay and ATH Móvil.
 
 My **Java and Spring Boot** projects tackle problems like [settling a fine only once](https://github.com/Nikhil79922/library-management-system/blob/8b73f233e4da73dfc9239c06919abdd236f1c886/src/test/java/com/nikkssy/library_management/services/PaymentServiceImplTest.java#L120-L134) when both Stripe and the customer’s browser report the same payment.
 
-## Selected projects
+<p align="center">
+  <img src="assets/profile/tech-strip.svg" alt="Java, Spring Boot, Kafka, PostgreSQL, Redis, Docker, Node.js, AWS" width="95%" />
+</p>
+
+## Selected work
 
 <p align="center">
   <a href="https://github.com/Nikhil79922/library-management-system"><img src="assets/profile/library.svg" alt="Library management · Spring Boot, JPA, Stripe · Verifying membership payments and library fines" width="326" /></a>
@@ -36,14 +40,14 @@ My **Java and Spring Boot** projects tackle problems like [settling a fine only 
 
 </details>
 
-## Technical skills
+## Tools of the trade
 
 <p align="center">
   <img src="assets/profile/skills-1.svg" alt="Backend — Java, Spring Boot, Node.js, Spring MVC, Hibernate, REST APIs. Data — PostgreSQL, MySQL, MongoDB, Redis, SQL tuning, transactions. Messaging and services — Kafka, RabbitMQ, OpenFeign, Spring Cloud Gateway, Eureka." width="326" />
   <img src="assets/profile/skills-2.svg" alt="Security — Spring Security, OAuth 2.0, JWT, role-based access, signed webhooks. Testing — JUnit 5, Mockito, AssertJ, unit tests, Postman. Deployment — Docker, GitHub Actions, Nginx, AWS EC2, S3, Linux." width="326" />
 </p>
 
-## Experience
+## Experience & impact
 
 **Software Engineer · Narola Infotech**<br />January 2025 – Present
 
